@@ -1,0 +1,20 @@
+{
+  "name": "@pedigree/iagarb",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Convert KinTrack CSV exports into filled IAGARB pedigree PDFs.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -p ."
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}
