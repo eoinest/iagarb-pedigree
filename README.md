@@ -11,3 +11,5 @@ pnpm dev        # http://localhost:3000
 pnpm test
 pnpm lint && pnpm fmt:check && pnpm typecheck
 ```
+
+Code is MIT. The blank pedigree form (`apps/web/public/iagarb-template.pdf`) is © IAGARB and not covered by the MIT license.
